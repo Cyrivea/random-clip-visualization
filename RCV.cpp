@@ -1,7 +1,6 @@
-#include<stdio>
-int main()
-{
+#include <cstdio>
 
-    
+int main() {
+    printf("Hello world!");
     return 0;
 }
